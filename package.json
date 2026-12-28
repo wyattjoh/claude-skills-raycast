@@ -37,6 +37,11 @@
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.56.1"
   },
+  "overrides": {
+    "@raycast/api": {
+      "esbuild": "^0.28.1"
+    }
+  },
   "scripts": {
     "build": "ray build",
     "dev": "ray develop",
